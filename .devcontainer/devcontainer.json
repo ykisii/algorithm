@@ -1,0 +1,31 @@
+{
+  "name": "Algorithm x dart",
+  
+  // 1. 使用するDockerイメージ
+  // dart:stableイメージを直接指定
+  "image": "dart:stable", 
+
+  // 2. コンテナ内のワーキングディレクトリ
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+
+  // 3. コンテナが起動した後に実行するコマンド
+  // 依存関係をインストール（pubspec.yamlがある場合）
+  "postCreateCommand": "dart pub get",
+
+  // 4. VS Codeのおすすめ拡張機能
+  // 接続時に自動でインストールされます
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dart-code.dart-code",
+        "dart-code.flutter" // Flutter開発も行う場合
+      ]
+    }
+  },
+
+  // 5. ホストのポートフォワード設定（Webサーバーなどを使用する場合）
+  // "forwardPorts": [8080],
+
+  // 6. ユーザー権限の設定（Linux/macOSの場合にパーミッション問題を回避）
+  "remoteUser": "root"
+}
