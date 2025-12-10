@@ -1,0 +1,8 @@
+import 'package:test/test.dart';
+import '../bin/number_of_calcurations.dart';
+
+void main() {
+  test('calculate', () {
+    expect(linearTime(15, 3, 5), 7);
+  });
+}
