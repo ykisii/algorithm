@@ -5,4 +5,7 @@ void main() {
   test('calculate', () {
     expect(linearTime(15, 3, 5), 7);
   });
+  test('wholeSearch', () {
+    expect(wholeSearch(3, 4), 6);
+  });  
 }
