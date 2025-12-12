@@ -7,5 +7,6 @@ void main() {
   });
   test('wholeSearch', () {
     expect(wholeSearch(3, 4), 6);
-  });  
+    expect(wholeSearch(2, 3), 3);
+  });
 }
